@@ -5,3 +5,5 @@ data/state.json
 
 *.pt
 *api*key*.txt
+
+data/state.json
